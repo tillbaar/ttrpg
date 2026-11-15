@@ -42,7 +42,7 @@ The mortal species of the world are generally classified into three categories: 
   </div>
   <div class="text-wrap">
     <p>
-      The {% bemph "Bosmer" %}, also called Wood Elves by men, are the nimble elves of Valenwood, a forested province in southwestern Tamriel. They are commonly slight of stature and sometimes sport antlers or horns. They deliberately reject the rigid formality of Aldmeri high culture in favor of a simpler existence in harmony with nature. Exceptionally agile and quick-witted, wood elves excel as scouts and thieves, and are universally recognised as the finest archers. Bosmeri society in Valenwood is deeply intertwined with the Green Pact, a strict religious edict mandated by Y'ffre, the Spirit of the Now, which absolutely forbids the harming of any vegetation within Valenwood. Consequently, traditional Bosmer are exclusively carnivorous and practise ritual cannibalism. They utilise bone and animal products for their constructions and rely entirely on foreign imports for plant-based materials. However, Bosmer living outside of Valenwood usually regard these strictures far less rigidly. During the Interregnum, the Bosmer were absorbed into the Aldmeri Dominion. The alliance has been rocky, though, given that many Wood Elves perceive the Dominion as &raquo;&hairsp;polluting&hairsp;&laquo; Valenwood.
+      The {% bemph "Bosmer" %}, also called Wood Elves by men, are the nimble elves of Valenwood, a forested province in southwestern Tamriel. They are commonly slight of stature and sometimes sport antlers or horns. They deliberately reject the rigid formality of Aldmeri high culture in favour of a simpler existence in harmony with nature. Exceptionally agile and quick-witted, wood elves excel as scouts and thieves, and are universally recognised as the finest archers. Bosmeri society in Valenwood is deeply intertwined with the Green Pact, a strict religious edict mandated by Y'ffre, the Spirit of the Now, which absolutely forbids the harming of any vegetation within Valenwood. Consequently, traditional Bosmer are exclusively carnivorous and practise ritual cannibalism. They utilise bone and animal products for their constructions and rely entirely on foreign imports for plant-based materials. However, Bosmer living outside of Valenwood usually regard these strictures far less rigidly. During the Interregnum, the Bosmer were absorbed into the Aldmeri Dominion. The alliance has been rocky, though, given that many Wood Elves perceive the Dominion as &raquo;&hairsp;polluting&hairsp;&laquo; Valenwood.
     </p>
   </div>
 
@@ -66,7 +66,7 @@ The mortal species of the world are generally classified into three categories: 
   </div>
   <div class="text-wrap">
     <p>
-      The {% bemph "Dunmer" %}, also known as Dark Elves, are the grey-skinned, red-eyed elves of Morrowind. &raquo;&hairsp;Dark&hairsp;&laquo; is variously interpreted as meaning &raquo;&hairsp;dark-skinned&hairsp;&laquo;, &raquo;&hairsp;gloomy&hairsp;&laquo;, or &raquo;&hairsp;ill-favored by fate&hairsp;&laquo;, with the Dunmer and their national identity embracing all these various connotations with enthusiasm. Their combination of powerful intellects with a strong and agile physique often produce great warriors and sorcerers. Dunmer distrust and are distrusted by most other cultures. They are often called proud, ruthless, and xenophobic, but greatly value loyalty and family. The history of the Dunmer begins with the Chimer, an Aldmeri splinter group that followed the prophet Veloth to present-day Morrowind, seeking religious freedom. They now predominantly worship the three living gods of the Tribunal: Almalexia, Sotha Sil, and Vivec, also known together as {% daedric "ASV" %}. Dark Elven society is currently divided between the nomadic Ashlander tribes and the settled Great Houses, which represent the dominant culture. Political machinations are constant, and assassinations are common, with the legally established Morag Tong providing such services. Enslavement of Argonians and Khajiit is commonplace, although many men and mer are also enslaved. Despite the claim that owning slaves is their right, many Dunmer still find the practice abhorrent and immoral.
+      The {% bemph "Dunmer" %}, also known as Dark Elves, are the grey-skinned, red-eyed elves of Morrowind. &raquo;&hairsp;Dark&hairsp;&laquo; is variously interpreted as meaning &raquo;&hairsp;dark-skinned&hairsp;&laquo;, &raquo;&hairsp;gloomy&hairsp;&laquo;, or &raquo;&hairsp;ill-favoured by fate&hairsp;&laquo;, with the Dunmer and their national identity embracing all these various connotations with enthusiasm. Their combination of powerful intellects with a strong and agile physique often produce great warriors and sorcerers. Dunmer distrust and are distrusted by most other cultures. They are often called proud, ruthless, and xenophobic, but greatly value loyalty and family. The history of the Dunmer begins with the Chimer, an Aldmeri splinter group that followed the prophet Veloth to present-day Morrowind, seeking religious freedom. They now predominantly worship the three living gods of the Tribunal: Almalexia, Sotha Sil, and Vivec, also known together as {% daedric "ASV" %}. Dark Elven society is currently divided between the nomadic Ashlander tribes and the settled Great Houses, which represent the dominant culture. Political machinations are constant, and assassinations are common, with the legally established Morag Tong providing such services. Enslavement of Argonians and Khajiit is commonplace, although many men and mer are also enslaved. Despite the claim that owning slaves is their right, many Dunmer still find the practice abhorrent and immoral.
     </p>
   </div>
 
@@ -102,7 +102,7 @@ The mortal species of the world are generally classified into three categories: 
   </div>
   <div class="text-wrap">
     <p>
-      The {% bemph "Khajiit" %}, meaning &raquo;&hairsp;desert-walker&hairsp;&laquo; in their native language, Ta'agra, are cat-like people from Elsweyr, a southern coastal province defined by arid badlands and dense tropical jungles. While they are renowned for their extraordinary intelligence and agility, Khajiit are most unique in their physiological connection to the ja-Kha'jay, the Lunar Lattice. A Khajiit's morphology is entirely determined by the phases of the moons, Jone and Jode, at the time of their birth. This results in wildly diverse morphotypes ranging from the quadrupedal, housecat-sized Alfiq to the towering Pahmar-raht tiger men. Khajiiti society is deeply mystical and heavily centered around the cultivation and consumption of moon sugar, a narcotic regarded as sacred and believed to be made from crystallised moonlight. Consequently, while outsiders frequently dismiss them as habitual smugglers, drug addicts, and common thieves, the Khajiit possess a complex, spiritual culture bound by an ancient reverence for the moons and their own divine pantheon. Roughly 300 years ago, the Elsweyr Confederacy, composed of the two Kingdoms Anequina in the north and Pellitine in the south,  was ravaged by the outbreak of the Knahaten Flu. Unexpected help came from the Altmer, bringing direly needed healers and supplies. Thus, 20 years later, Elsweyr joined the Altmeri Dominion.
+      The {% bemph "Khajiit" %}, meaning &raquo;&hairsp;desert-walker&hairsp;&laquo; in their native language, Ta'agra, are cat-like people from Elsweyr, a southern coastal province defined by arid badlands and dense tropical jungles. While they are renowned for their extraordinary intelligence and agility, Khajiit are most unique in their physiological connection to the ja-Kha'jay, the Lunar Lattice. A Khajiit's morphology is entirely determined by the phases of the moons, Jone and Jode, at the time of their birth. This results in wildly diverse morphotypes ranging from the quadrupedal, housecat-sized Alfiq to the towering Pahmar-raht tiger men. Khajiiti society is deeply mystical and heavily centred around the cultivation and consumption of moon sugar, a narcotic regarded as sacred and believed to be made from crystallised moonlight. Consequently, while outsiders frequently dismiss them as habitual smugglers, drug addicts, and common thieves, the Khajiit possess a complex, spiritual culture bound by an ancient reverence for the moons and their own divine pantheon. Roughly 300 years ago, the Elsweyr Confederacy, composed of the two Kingdoms Anequina in the north and Pellitine in the south,  was ravaged by the outbreak of the Knahaten Flu. Unexpected help came from the Altmer, bringing direly needed healers and supplies. Thus, 20 years later, Elsweyr joined the Altmeri Dominion.
     </p>
   </div>
 
@@ -213,7 +213,7 @@ Species not included in the following list begin play with an additional free No
         <li><b>Four Legs</b>: Accustomed to moving on all fours, four-legged Khajiit ignore the penalty for Difficult Ground.</li>
         <li><b>Versatility</b>: Four-legged Khajiit are nothing if not adaptable. They receive an additional free Novice Edge of their choice, though they must meet all the Edge’s requirements.</li>
         <li><b>Vicious Claws</b>: Senche possess deadly claws that increase the damage they inflict to Strength + d6.</li>
-        <li style="margin-bottom: 0;"><b>No Hands</b>: Four-legged Khajiit and do not possess hands. They cannot use equipment that wasn’t specifically designed for them. Clothing and armor may be placed on them but they cannot take off or put on anything but the simplest garments by themselves.</li>
+        <li style="margin-bottom: 0;"><b>No Hands</b>: Four-legged Khajiit and do not possess hands. They cannot use equipment that wasn’t specifically designed for them. Clothing and armour may be placed on them but they cannot take off or put on anything but the simplest garments by themselves.</li>
       </ul></td>
     </tr>
   </tbody>
@@ -238,7 +238,7 @@ Every character starts with a d4 in each of the five attributes: Agility, Mind, 
   </div>
   <div class="text-wrap" style="display: flex; flex-direction: column; justify-content: center; height: 100%;">
     <p>
-      {% bemph "Mind" %} measures your ability to reason, research, and apply logic. It also covers  thinking quickly and reacting correctly on little information. You can recall and analyze information from books or from your senses. No puzzle or mystery can thwart the truly intelligent.
+      {% bemph "Mind" %} measures your ability to reason, research, and apply logic. It also covers  thinking quickly and reacting correctly on little information. You can recall and analyse information from books or from your senses. No puzzle or mystery can thwart the truly intelligent.
     </p>
   </div>
 
@@ -256,7 +256,7 @@ Every character starts with a d4 in each of the five attributes: Agility, Mind, 
   </div>
   <div class="text-wrap" style="display: flex; flex-direction: column; justify-content: center; height: 100%;">
     <p>
-      {% bemph "Strength" %} Strength governs how much you can lift, how hard you can punch, and how much force you can push your body to exert. It determines the damage you inflict in close combat, and the weight of weapons and armor you can comfortably handle. Strength also determines your carrying capacity.
+      {% bemph "Strength" %} Strength governs how much you can lift, how hard you can punch, and how much force you can push your body to exert. It determines the damage you inflict in close combat, and the weight of weapons and armour you can comfortably handle. Strength also determines your carrying capacity.
     </p>
   </div>
 
@@ -293,10 +293,10 @@ This skill is the discipline of using ranged weapons. The bow is the dominant fo
 This skill covers basic physical activities such as running and swimming. It enables you to assess and use your own body correctly, to conserve your strength, and to get the best performance out of yourself. An athletic adventurer is also a good climber. This skill also encompasses the ability to use weapons designed to be thrown at an enemy, rather than those which fire projectiles. Throwing knives, shuriken, javelins, chakrams, and nets are all used with this skill.
 
 {% bemph "Bureaucracy" %}&ensp;(&hairsp;Spirit&hairsp;)<br>
-Bureaucracy represents your acumen in organisational, mercantile, and legal endeavors. Bureaucracy is used to assess and evaluate the resources &mdash; both wealth and manpower &mdash; available to one's self or one’s rivals, as well as to understand the legal codes of a society or the bureaucratic structure of an organization.
+Bureaucracy represents your acumen in organisational, mercantile, and legal endeavours. Bureaucracy is used to assess and evaluate the resources &mdash; both wealth and manpower &mdash; available to one's self or one’s rivals, as well as to understand the legal codes of a society or the bureaucratic structure of an organisation.
 
 {% bemph "Craft" %}&ensp;(&hairsp;Mind&hairsp;)<br>
-Craft is used to create or repair objects through skilled labor, whether forging a sword, cutting the gem for a merchant prince’s brooch, or planning and overseeing the construction of a temple.
+Craft is used to create or repair objects through skilled labour, whether forging a sword, cutting the gem for a merchant prince’s brooch, or planning and overseeing the construction of a temple.
 
 {% bemph "Investigation" %}&ensp;(&hairsp;Mind&hairsp;)<br>
 Investigation is used to uncover hidden or obscured details through close surveillance or examination, whether it is searching a magistrate's chamber for a hidden letter, unearthing clues at the scene of a murder, or reconstructing the details of a crime from the evidence presented before a judge at court. This skill is also used to read the emotional tells or body language of other characters to discern their inner thoughts.
@@ -307,7 +307,7 @@ Larceny covers a range of talents that fall under the general penumbra of crimin
 {% bemph "Linguistics" %}&ensp;(&hairsp;Mind&hairsp;)<br>
 This skill is used to compose written works &mdash; literary epics, poetic verse, propaganda pamphlets, pornography, or even a simple conversational letter. It can also be used to influence the thoughts and feelings of characters who read such works. This skill also determines how many additional languages you have learned.
 
-You begin play knowing half your Smarts die type in different languages. This usually comprises the regional language of your home and Cyrodiilic, also called Tamrielic or the common tongue. For each point invested into the Linguistics skill, you may learn an additional language. The list of other languages includes, but is not limited to:
+You begin play knowing half your Mind die type in different languages. This usually comprises the regional language of your home and Cyrodiilic, also called Tamrielic or the common tongue. For each point invested into the Linguistics skill, you may learn an additional language. The list of other languages includes, but is not limited to:
 
 <table class="borders-custom col-1-nowrap" style="border-spacing: 0;">
   <tbody>
@@ -368,7 +368,7 @@ This skill is your understanding of the social context in which you act, encompa
 This skill is the ability to effectively lead, intimidate, or persuade through force of personality. It can be used to influence the thoughts and feelings of other characters. When a hot-blooded general rallies her troops with an inspiring battle cry, a witty conversationalist charms those around her over the course of a party, or a thief blurts a convincing explanation for how she came into possession of a carved jade idol, all of these characters are using Presence.
 
 {% bemph "Riding" %}&ensp;(&hairsp;Agility&hairsp;)<br>
-This skill is used to ride on a horse, ox, durzog, silt strider, or more exotic mount, as well as to maneuver in vehicles such as chariots or carts that are led by horses or beasts of burden.
+This skill is used to ride on a horse, ox, durzog, silt strider, or more exotic mount, as well as to manoeuvre in vehicles such as chariots or carts that are led by horses or beasts of burden.
 
 {% bemph "Sailing" %}&ensp;(&hairsp;Agility&hairsp;)<br>
 This skill is used to captain a seafaring vessel through the great oceans and rivers that make up much of the world. It is used both for maneuvering a vessel and for plotting a course using sea charts and navigational instruments. While the vast majority of vehicles in the Second Age are ocean-faring ships, the Sailing skill can also be used to pilot more exotic vessels, such as the hot-air balloon skyships used by the Sload or many of the ancient, wondrous vehicles lost with the Dwemer.
@@ -416,7 +416,7 @@ A character's default {% bemph "Size" %} is 0 unless altered by Species Qualitie
 
 ## Equipment
 
-Characters start with {% bemph "300&#8239;dr" %} (coins called Septims, or colloquially Drakes) you can use to purchase whatever you like from the list of weapons, armor, and other items. The equipment you list on your character sheet should be your character’s &raquo;&hairsp;adventuring&hairsp;&laquo; gear rather than an exhaustive list of everything they own.
+Characters start with {% bemph "300&#8239;dr" %} (coins called Septims, or colloquially Drakes) you can use to purchase whatever you like from the list of weapons, armour, and other items. The equipment you list on your character sheet should be your character’s &raquo;&hairsp;adventuring&hairsp;&laquo; gear rather than an exhaustive list of everything they own.
 
 You need to keep track of the combined weight of the equipment your character is carrying. If you carry more than the weight listed in the table below, you are encumbered. {% bemph "Encumbered" %} characters subtract 2 from their Pace (minimum 1), running rolls, Agility and all Skills linked to Agility, and Vigor rolls made to resist Fatigue. At three times the lifted weight or more, you can move at a Pace of 1 for a number of rounds equal to your Vigor. Every round thereafter you must succeed at a Vigor roll or take a level of Fatigue. The maximum weight your character can lift or carry is four times the listed weight.
 
